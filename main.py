@@ -1,3 +1,4 @@
+# BFS shortest path
 import os
 from collections import deque
 n = os.listdir('/input')[0]
