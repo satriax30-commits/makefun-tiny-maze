@@ -1,4 +1,5 @@
 # BFS shortest path
+# rows are glued with '#' so walking off a row edge hits a wall, no bounds check needed
 import os
 from collections import deque
 n = os.listdir('/input')[0]
